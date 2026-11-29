@@ -17,3 +17,4 @@ user=_app seinfo=platform name=com.google.android.connectivitythermalpowermanage
 user=system seinfo=platform name=com.google.SSRestartDetector domain=ssr_detector_app type=system_app_data_file levelFrom=user
 user=system seinfo=platform name=com.google.android.repairmode domain=repair_mode_app type=app_data_file levelFrom=user
 user=system seinfo=platform name=com.google.android.satellite domain=pixelntnservice_app type=app_data_file levelFrom=all
+user=_app isPrivApp=true seinfo=viper4android name=com.llsl.viper4android domain=viper_app type=privapp_data_file levelFrom=user

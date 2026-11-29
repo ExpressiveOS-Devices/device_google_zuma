@@ -1,0 +1,8 @@
+app_domain(viper_app)
+net_domain(viper_app)
+bluetooth_domain(viper_app)
+priv_app_domain(viper_app)
+
+# ViPER4Android 2.1.1 ViperRepository.kt aidlMode checks ServiceManager.listServices()
+# for the audio effect IFactory before connecting to viper.control.
+allow viper_app servicemanager:service_manager list;
