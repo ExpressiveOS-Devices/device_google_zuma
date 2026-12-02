@@ -34,4 +34,7 @@
     <signer signature="@EUICCSUPPORTPIXEL" >
         <seinfo value="EuiccSupportPixel" />
     </signer>
+    <signer signature="@VIPER4ANDROID" >
+        <seinfo value="viper4android" />
+    </signer>
 </policy>
