@@ -138,7 +138,7 @@ ifneq ($(WITH_AVB),true)
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
 endif
 
-BOOT_SECURITY_PATCH ?= 2026-11-05
+BOOT_SECURITY_PATCH ?= 2026-12-05
 BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += \
     --prop com.android.build.boot.os_version:$(PLATFORM_VERSION_LAST_STABLE) \
     --prop com.android.build.boot.security_patch:$(BOOT_SECURITY_PATCH) \
