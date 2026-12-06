@@ -11,6 +11,8 @@ allow insmod-sh kernel:process setsched;
 allow insmod-sh kmsg_debug_device:chr_file rw_file_perms;
 allow insmod-sh self:capability sys_module;
 allow insmod-sh self:capability sys_nice;
+allow insmod-sh system_bootstrap_lib_file:dir r_dir_perms;
+allow insmod-sh system_bootstrap_lib_file:file { execute read open getattr map };
 allow insmod-sh system_dlkm_file:dir r_dir_perms;
 allow insmod-sh system_dlkm_file:file r_file_perms;
 allow insmod-sh system_dlkm_file:system module_load;
