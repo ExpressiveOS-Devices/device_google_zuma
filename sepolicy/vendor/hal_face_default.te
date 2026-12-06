@@ -33,4 +33,5 @@ allow hal_face_default hal_pixel_display_service:service_manager find;
 allow hal_face_default mnt_vendor_file:dir search;
 allow hal_face_default sysfs_faceauth_rawimage_heap:file rw_file_perms;
 allow hal_face_default tee_device:chr_file rw_file_perms;
+allow hal_face_default tmpfs:file { rw_file_perms map };
 allow hal_face_default vndbinder_device:chr_file ioctl;

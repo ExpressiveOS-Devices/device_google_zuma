@@ -10,6 +10,7 @@
 /data/vendor/dump_touch/dump\.log u:object_r:vendor_touch_dump_file:s0
 /data/vendor/dump_touch/dumping u:object_r:vendor_touch_dump_file:s0
 /data/vendor/edgetpu(/.*)? u:object_r:edgetpu_vendor_service_data_file:s0
+/data/vendor/facedata(/.*)? u:object_r:face_vendor_data_file:s0
 /data/vendor/fingerprint(/.*)? u:object_r:fingerprint_vendor_data_file:s0
 /data/vendor/firmware/wifi(/.*)? u:object_r:updated_wifi_firmware_data_file:s0
 /data/vendor/gps(/.*)? u:object_r:vendor_gps_file:s0
@@ -82,6 +83,9 @@
 /dev/acd-com.google.usf.sc u:object_r:aoc_device:s0
 /dev/acd-com.google.usf.sc.non_wake_up u:object_r:aoc_device:s0
 /dev/acd-debug u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_ctl u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_data_rx u:object_r:aoc_device:s0
+/dev/acd-gnss_passthrough_data_tx u:object_r:aoc_device:s0
 /dev/acd-hotword_notification u:object_r:aoc_device:s0
 /dev/acd-hotword_pcm u:object_r:aoc_device:s0
 /dev/acd-logging u:object_r:aoc_device:s0

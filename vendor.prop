@@ -146,6 +146,9 @@ ro.surface_flinger.set_touch_timer_ms=200
 ro.surface_flinger.supports_background_blur=1
 ro.surface_flinger.use_color_management=true
 ro.surface_flinger.use_content_detection_for_refresh_rate=true
+ro.surface_flinger.allow_external_formats_in_precompilation=true
+ro.surface_flinger.game_default_frame_rate_override=60
+ro.surface_flinger.renderengine_graphite_vulkan=true
 ro.surface_flinger.wcg_composition_dataspace=143261696
 
 # Suspend
@@ -166,6 +169,7 @@ persist.vendor.ril.log.base_dir=/data/vendor/radio/sit-ril
 persist.vendor.ril.log.chunk_size=5242880
 persist.vendor.ril.log.num_file=3
 persist.vendor.ril.log_mask=3
+persist.vendor.ril.radioexternal_hal_type=hidl
 persist.vendor.ril.support_nr_ds=1
 persist.vendor.ril.use_radio_hal=2.2
 persist.vendor.sys.modem.logging.br_num=5

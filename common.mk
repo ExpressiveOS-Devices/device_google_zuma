@@ -322,15 +322,6 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayProductZuma \
     FrameworkResOverlayVendorZuma \
     GazeOverlay \
-    GlanceableHubConfigOverlay \
-    GlanceableHubSettingsConfigOverlay \
-    GlanceableHubSettingsConfigOverlay2022 \
-    GlanceableHubSysuiConfigOverlay \
-    GoogleConfigOverlay \
-    GooglePermissionControllerSafetyCenterOverlay \
-    PixelConfigOverlay2019 \
-    PixelConfigOverlay2021 \
-    PixelConfigOverlayCommon \
     PixelConnectivityOverlay2023 \
     PixelDisplayServiceOverlayProductZuma \
     PixelNfcOverlayCommon \
@@ -344,6 +335,19 @@ PRODUCT_PACKAGES += \
     TeleServiceOverlayProductZuma \
     TeleServiceOverlayVendorZuma \
     TelephonyProviderOverlayProductZuma
+
+ifeq ($(WITH_GMS),true)
+PRODUCT_PACKAGES += \
+    GlanceableHubConfigOverlay \
+    GlanceableHubSettingsConfigOverlay \
+    GlanceableHubSettingsConfigOverlay2022 \
+    GlanceableHubSysuiConfigOverlay \
+    GoogleConfigOverlay \
+    GooglePermissionControllerSafetyCenterOverlay \
+    PixelConfigOverlay2019 \
+    PixelConfigOverlay2021 \
+    PixelConfigOverlayCommon
+endif
 
 PRODUCT_PACKAGES += \
     SettingsOverlayZuma \
