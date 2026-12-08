@@ -324,10 +324,8 @@ PRODUCT_PACKAGES += \
     GazeOverlay \
     PixelConnectivityOverlay2023 \
     PixelDisplayServiceOverlayProductZuma \
-    PixelNfcOverlayCommon \
     PixelTetheringOverlay2021 \
     PixelWifiOverlay2024_midyearZuma \
-    SafetyRegulatoryInfoOverlayProductZuma \
     SettingsGoogleOverlayProductZuma \
     SettingsProviderOverlayProductZuma \
     SystemUIGoogleOverlayProductZuma \
