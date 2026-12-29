@@ -302,7 +302,7 @@
     </hal>
     <hal format="aidl">
         <name>vendor.google.whitechapel.audio.extension</name>
-        <version>7-8</version>
+        <version>7-10</version>
         <interface>
             <name>IAudioExtension</name>
             <instance>default</instance>
